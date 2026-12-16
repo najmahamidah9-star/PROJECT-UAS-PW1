@@ -3,7 +3,7 @@
 ## Identitas
 - Nama: Najma Hamidah
 - NIM: 241091700206
-- Nomor absensi: 18 (cocokkan dengan absensi resmi)
+- Nomor absensi: 18
 - Tema: Website Informasi Kalender Akademik
 
 ## Deskripsi
