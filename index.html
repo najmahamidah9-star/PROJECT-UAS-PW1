@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalender Akademik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/kalender.svg" alt="Ilustrasi kalender" width="120">
+    <h1>Kalender Akademik</h1>
+    <p>Informasi jadwal kuliah, ujian, libur, dan agenda penting kampus.</p>
+    <nav>
+      <a href="#informasi">Informasi</a>
+      <a href="#resmi">Jadwal Kampus</a>
+      <a href="#form">Tambah Agenda</a>
+      <a href="#daftar">Daftar Agenda</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="informasi">
+      <h2>Informasi</h2>
+      <article>
+        <p>Website ini membantu mahasiswa memantau dan mencatat agenda akademik.</p>
+        <button type="button" id="btnPanduan">Tampilkan Panduan</button>
+        <p id="panduan" style="display:none">Isi formulir, klik Simpan, lalu lihat hasilnya pada Daftar Agenda.</p>
+      </article>
+    </section>
+
+    <section id="resmi">
+      <h2>Kalender Akademik UNPAM</h2>
+      <p>Semester Gasal 2026/2027. Tanggal dapat berubah sesuai kebijakan yang berlaku.</p>
+      <button type="button" id="btnMuat">Muat Jadwal</button>
+      <p id="statusAjax"></p>
+      <ul id="jadwalResmi"></ul>
+    </section>
+
+    <section id="form">
+      <h2>Tambah Agenda</h2>
+      <form id="formAgenda" novalidate>
+        <label for="nama">Nama kegiatan *</label>
+        <input id="nama" type="text">
+        <label for="kategori">Kategori *</label>
+        <select id="kategori">
+          <option value="">-- Pilih --</option>
+          <option>Perkuliahan</option>
+          <option>Ujian</option>
+          <option>Libur</option>
+          <option>Agenda Kampus</option>
+        </select>
+        <label for="tanggal">Tanggal *</label>
+        <input id="tanggal" type="date">
+        <label for="email">Email penanggung jawab *</label>
+        <input id="email" type="email">
+        <label for="telepon">Nomor telepon * (10-13 angka, diawali 08)</label>
+        <input id="telepon" type="tel">
+        <label for="keterangan">Keterangan</label>
+        <textarea id="keterangan" maxlength="150"></textarea>
+        <small id="hitung">0/150</small>
+        <button type="submit">Simpan</button>
+        <p id="pesan" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="daftar">
+      <h2>Daftar Agenda</h2>
+      <label for="filter">Filter kategori</label>
+      <select id="filter">
+        <option value="Semua">Semua</option>
+        <option>Perkuliahan</option>
+        <option>Ujian</option>
+        <option>Libur</option>
+        <option>Agenda Kampus</option>
+      </select>
+      <div class="tabel">
+        <table>
+          <thead>
+            <tr><th>Kegiatan</th><th>Kategori</th><th>Tanggal</th><th>Kontak</th><th>Keterangan</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="isiTabel"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <p>Najma Hamidah | NIM 241091700206 | Pemrograman Web 1</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

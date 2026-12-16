@@ -1,0 +1,43 @@
+/* Palet coklat */
+:root {
+  --tua: #4e342e;
+  --sedang: #8d6e63;
+  --muda: #d7ccc8;
+  --krem: #faf6f1;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--krem); color: #2e201c; line-height: 1.6; }
+
+header { background: var(--tua); color: #fff; text-align: center; padding: 24px 16px; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+nav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+nav a:hover { background: var(--sedang); }
+
+main { max-width: 900px; margin: auto; padding: 16px; }
+section { background: #fff; border: 1px solid var(--muda); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+h2 { color: var(--tua); margin-top: 0; }
+
+label { display: block; margin-top: 10px; font-weight: 600; }
+input, select, textarea { width: 100%; padding: 8px; border: 1px solid var(--sedang); border-radius: 6px; font: inherit; }
+button { background: var(--tua); color: #fff; border: 0; border-radius: 6px; padding: 8px 16px; margin-top: 10px; cursor: pointer; }
+button:hover { background: var(--sedang); }
+.sorot { background: var(--krem); }
+.salah { border: 2px solid #b3261e; }
+.error { color: #b3261e; }
+.sukses { color: #2e6b30; }
+
+.tabel { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid var(--muda); padding: 8px; text-align: left; }
+th { background: var(--muda); }
+
+footer { background: var(--tua); color: #fff; text-align: center; padding: 12px; }
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  nav { flex-direction: column; }
+  main { padding: 8px; }
+  table { min-width: 600px; }
+}
