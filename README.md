@@ -50,7 +50,7 @@ https://najmahamidah9-star.github.io/PROJECT-UAS-PW1/
 
 ## Screenshot
 **Halaman utama**
-![Halaman utama](assets/halaman-utama.png)
+![Halaman utama](assets/halaman utama.png)
 
 **Jadwal kalender akademik (AJAX)**
 ![Jadwal](assets/jadwal.png)
