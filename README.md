@@ -37,7 +37,7 @@ HTML, CSS, JavaScript, jQuery, AJAX, JSON
 Gunakan Live Server di VS Code atau GitHub Pages. AJAX tidak berjalan jika index.html dibuka langsung dari folder.
 
 ## Tautan Website
-(tambahkan tautan GitHub Pages)
+(https://najmahamidah9-star.github.io/PROJECT-UAS-PW1/)
 
 ## Screenshot
 (tambahkan gambar)
