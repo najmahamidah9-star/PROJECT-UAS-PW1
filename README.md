@@ -65,7 +65,7 @@ https://najmahamidah9-star.github.io/PROJECT-UAS-PW1/
 ![Tampilan HP](assets/tampilan.png)
 
 ## Video Tutorial
-(tambahkan tautan video di sini)
+(https://youtu.be/HOoZ2o2hmJM?si=9ZSx0vAwQVnrfgq6)
 
 ## Sumber Data
 Jadwal pada `data/agenda.json` diringkas dari Kalender Akademik UNPAM Semester Gasal 2026/2027.
